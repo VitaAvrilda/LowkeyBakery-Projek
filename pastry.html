@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pastry | Lowkey Bakery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="css/pastry.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <a href="user_home.php" class="navbar-logo">
+        <img src="image/Logo.png" alt="Logo Lowkey Bakery" />
+      </a>
+
+      <div class="navbar-nav">
+        <a href="user_home.php">Menu</a>
+        <a href="user_home.php">Sosial&Store</a>
+        <a href="user_home.php">Review</a>
+        <a href="user_home.php">About Us</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="search"><i data-feather="search"></i></a>
+        <a href="cart.php" id="shopping-cart"
+          ><i data-feather="shopping-cart"></i
+        ></a>
+        <a href="profile.php" id="user"><i data-feather="user"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <section class="product-section" id="pastry">
+      <h2><span>Pastry</span></h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img
+            src="image/Chocolate Almond Croissants.jpeg"
+            alt="Chocolate Almond Croissants"
+          />
+          <p class="product-name">Chocolate Almond Croissants</p>
+          <p class="product-price">Rp. 20.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input
+              type="hidden"
+              name="nama_produk"
+              value="Chocolate Almond Croissants"
+            />
+            <input type="hidden" name="harga" value="20000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/cream chese puff.jpeg" alt="Cream Cheese Puff" />
+          <p class="product-name">Cream Cheese Puff</p>
+          <p class="product-price">Rp. 20.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Cream Cheese Puff" />
+            <input type="hidden" name="harga" value="20000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/chicken pie.jpg" alt="Chicken Pie" />
+          <p class="product-name">Chicken Pie</p>
+          <p class="product-price">Rp. 20.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Chicken Pie" />
+            <input type="hidden" name="harga" value="20000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/danishchoco pastry.jpg" alt="Danish Choco Pastry" />
+          <p class="product-name">Danish Choco Pastry</p>
+          <p class="product-price">Rp. 20.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input
+              type="hidden"
+              name="nama_produk"
+              value="Danish Choco Pastry"
+            />
+            <input type="hidden" name="harga" value="20000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/fruitpastry.jpg" alt="Fruit Pastry" />
+          <p class="product-name">Fruit Pastry</p>
+          <p class="product-price">Rp. 20.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Fruit Pastry" />
+            <input type="hidden" name="harga" value="20000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/kue sus.jpg" alt="Kue Sus" />
+          <p class="product-name">Kue Sus</p>
+          <p class="product-price">Rp. 12.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Kue Sus" />
+            <input type="hidden" name="harga" value="12000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/croissantori.jpg" alt="Croissants Original" />
+          <p class="product-name">Croissants Original</p>
+          <p class="product-price">Rp. 20.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input
+              type="hidden"
+              name="nama_produk"
+              value="Croissants Original"
+            />
+            <input type="hidden" name="harga" value="20000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      feather.replace();
+    </script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

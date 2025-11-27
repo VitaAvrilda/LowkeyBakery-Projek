@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cakes | Lowkey Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="css/cakes.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="user_home.php" class="navbar-logo">
+        <img src="image/Logo.png" alt="Logo Lowkey Bakery" />
+      </a>
+      <div class="navbar-nav">
+        <a href="user_home.php">Menu</a>
+        <a href="user_home.php">Sosial&Store</a>
+        <a href="user_home.php">Review</a>
+        <a href="user_home.php">About Us</a>
+      </div>
+      <div class="navbar-extra">
+        <a href="#" id="search"><i data-feather="search"></i></a>
+        <a href="cart.php" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+        <a href="profile.php" id="user"><i data-feather="user"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <section class="product-section" id="cakes">
+      <h2><span>Cakes</span></h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="image/bento cake.jpeg" alt="Bento Cake" />
+          <p class="product-name">Bento Cake</p>
+          <p class="product-price">Rp. 35.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Bento Cake" />
+            <input type="hidden" name="harga" value="35000" />
+            Jumlah:
+            <input type="number" name="qty" value="1" min="1" style="width: 50px; text-align: center" />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/butter cake.jpeg" alt="Butter Cake" />
+          <p class="product-name">Butter Cake</p>
+          <p class="product-price">Rp. 32.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Butter Cake" />
+            <input type="hidden" name="harga" value="32000" />
+            Jumlah:
+            <input type="number" name="qty" value="1" min="1" style="width: 50px; text-align: center" />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/birthday cake.jpeg" alt="Birthday Cake" />
+          <p class="product-name">Birthday Cake</p>
+          <p class="product-price">Rp. 46.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Birthday Cake" />
+            <input type="hidden" name="harga" value="46000" />
+            Jumlah:
+            <input type="number" name="qty" value="1" min="1" style="width: 50px; text-align: center" />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/cheesecake.jpeg" alt="Cheesecake" />
+          <p class="product-name">Cheesecake</p>
+          <p class="product-price">Rp. 60.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Cheesecake" />
+            <input type="hidden" name="harga" value="60000" />
+            Jumlah:
+            <input type="number" name="qty" value="1" min="1" style="width: 50px; text-align: center" />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/cupcake.jpeg" alt="Cupcake" />
+          <p class="product-name">Cupcake</p>
+          <p class="product-price">Rp. 52.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Cupcake" />
+            <input type="hidden" name="harga" value="52000" />
+            Jumlah:
+            <input type="number" name="qty" value="1" min="1" style="width: 50px; text-align: center" />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/blackforestcake.jpeg" alt="Black Forest Cake" />
+          <p class="product-name">Black Forest Cake</p>
+          <p class="product-price">Rp. 67.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Black Forest Cake" />
+            <input type="hidden" name="harga" value="67000" />
+            Jumlah:
+            <input type="number" name="qty" value="1" min="1" style="width: 50px; text-align: center" />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/disneycake.jpeg" alt="Disney Cake" />
+          <p class="product-name">Disney Cake</p>
+          <p class="product-price">Rp. 83.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Disney Cake" />
+            <input type="hidden" name="harga" value="83000" />
+            Jumlah:
+            <input type="number" name="qty" value="1" min="1" style="width: 50px; text-align: center" />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/ugly cake.jpeg" alt="Ugly Cake" />
+          <p class="product-name">Ugly Cake</p>
+          <p class="product-price">Rp. 35.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Ugly Cake" />
+            <input type="hidden" name="harga" value="35000" />
+            Jumlah:
+            <input type="number" name="qty" value="1" min="1" style="width: 50px; text-align: center" />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      feather.replace();
+    </script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

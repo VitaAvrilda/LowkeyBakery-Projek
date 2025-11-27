@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cookies | Lowkey Bakery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="css/cookies.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="user_home.php" class="navbar-logo">
+        <img src="image/Logo.png" alt="Logo Lowkey Bakery" />
+      </a>
+
+      <div class="navbar-nav">
+        <a href="user_home.php">Menu</a>
+        <a href="user_home.php">Sosial&Store</a>
+        <a href="user_home.php">Review</a>
+        <a href="user_home.php">About Us</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="search"><i data-feather="search"></i></a>
+        <a href="cart.php" id="shopping-cart">
+          <i data-feather="shopping-cart"></i>
+        </a>
+        <a href="profile.php" id="user"><i data-feather="user"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <section class="product-section" id="cookies">
+      <h2><span>Cookies</span></h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img
+            src="image/chocolate chip cookies.jpeg"
+            alt="ChocoChip Cookies"
+          />
+          <p class="product-name">Chocochip Cookies</p>
+          <p class="product-price">Rp. 25.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Chocochip Cookies" />
+            <input type="hidden" name="harga" value="25000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/heart cookie.jpeg" alt="Heart Cookies" />
+          <p class="product-name">Heart Cookies</p>
+          <p class="product-price">Rp. 11.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Heart Cookies" />
+            <input type="hidden" name="harga" value="11000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="image/White Chocolate Matcha Cookies.jpeg"
+            alt="Matcha Cookies"
+          />
+          <p class="product-name">Matcha Cookies</p>
+          <p class="product-price">Rp. 32.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Matcha Cookies" />
+            <input type="hidden" name="harga" value="32000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/cookiesmonster.jpg" alt="Cookie Monster" />
+          <p class="product-name">Cookie Monster</p>
+          <p class="product-price">Rp. 34.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Cookie Monster" />
+            <input type="hidden" name="harga" value="34000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/strawberry cookies.jpeg" alt="Strawberry Cookies" />
+          <p class="product-name">Strawberry Cookies</p>
+          <p class="product-price">Rp. 25.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input
+              type="hidden"
+              name="nama_produk"
+              value="Strawberry Cookies"
+            />
+            <input type="hidden" name="harga" value="25000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/pistachio cookies.jpeg" alt="Pistachio Cookies" />
+          <p class="product-name">Pistachio Cookies</p>
+          <p class="product-price">Rp. 30.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Pistachio Cookies" />
+            <input type="hidden" name="harga" value="30000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/lotus cookies.jpeg" alt="Lotus Cookies" />
+          <p class="product-name">Lotus Cookies</p>
+          <p class="product-price">Rp. 35.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Lotus Cookies" />
+            <input type="hidden" name="harga" value="35000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/Blueberry Cookies.jpeg" alt="Blueberry Cookies" />
+          <p class="product-name">Blueberry Cookies</p>
+          <p class="product-price">Rp. 25.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Blueberry Cookies" />
+            <input type="hidden" name="harga" value="25000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+
+        <div class="product-card">
+          <img src="image/almond cookies.jpg" alt="Almond Cookies" />
+          <p class="product-name">Almond Cookies</p>
+          <p class="product-price">Rp. 25.000</p>
+          <div class="stars">★★★★★</div>
+          <form action="tambah_cart.php" method="post">
+            <input type="hidden" name="nama_produk" value="Almond Cookies" />
+            <input type="hidden" name="harga" value="25000" />
+            Jumlah:
+            <input
+              type="number"
+              name="qty"
+              value="1"
+              min="1"
+              style="width: 50px; text-align: center"
+            />
+            <br /><br />
+            <button type="submit">Add to Cart</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      feather.replace();
+    </script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
